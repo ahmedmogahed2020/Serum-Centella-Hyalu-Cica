@@ -1,0 +1,545 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+  <title>SKIN1004 Hyalu-Cica Blue Serum | سيروم ترطيب وتفتيح 50ml</title>
+  <meta name="description" content="SKIN1004 Madagascar Centella Hyalu-Cica Blue Serum 50ml: ترطيب عميق + تهدئة + إشراقة. تركيبة Hyalu-Cica مع 5 Hyaluronic acids وCentella وNiacinamide." />
+
+  <style>
+    :root{
+      /* Blue Serum Theme */
+      --bg:#F5FBFF;
+      --bg2:#EAF6FF;
+      --line:#D7EAF9;
+
+      --text:#0f172a;
+      --muted:#6b7280;
+
+      --brand:#3FA0E8;     /* main blue */
+      --brand2:#0E62A8;    /* deep blue */
+      --chip:#EAF6FF;
+
+      --max:980px;
+      --shadow: 0 12px 26px rgba(6, 55, 110, .08);
+    }
+
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans Arabic", "Noto Sans";
+      color:var(--text);
+      line-height:1.75;
+      background:
+        radial-gradient(1100px 520px at 70% -10%, rgba(63,160,232,.22), transparent 60%),
+        radial-gradient(900px 420px at 0% 35%, rgba(63,160,232,.12), transparent 58%),
+        linear-gradient(180deg, var(--bg), var(--bg2));
+    }
+
+    .wrap{
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 18px 14px 34px;
+    }
+
+    /* Single flowing page */
+    .section{ padding: 18px 0; }
+    .divider{
+      height:1px;
+      background: linear-gradient(90deg, transparent, var(--line), transparent);
+      margin: 6px 0;
+    }
+
+    .topTag{
+      display:flex; gap:10px; flex-wrap:wrap; align-items:center;
+      color: var(--brand2);
+      font-weight: 1000;
+      letter-spacing:.2px;
+    }
+    .dot{
+      width:10px;height:10px;border-radius:999px;
+      background: var(--brand);
+      box-shadow: 0 0 0 7px rgba(63,160,232,.14);
+    }
+
+    h1{
+      margin: 10px 0 6px;
+      font-size: clamp(22px, 3.4vw, 34px);
+      line-height:1.25;
+    }
+    .sub{
+      color:var(--muted);
+      margin: 0 0 12px;
+      font-size: 14.5px;
+    }
+
+    .badges{
+      display:flex; flex-wrap:wrap; gap:10px;
+      margin: 10px 0 14px;
+    }
+    .badge{
+      background: rgba(255,255,255,.65);
+      border: 1px solid var(--line);
+      padding: 8px 10px;
+      border-radius: 999px;
+      font-size: 13px;
+      display:flex; gap:8px; align-items:center;
+      backdrop-filter: blur(6px);
+    }
+    .badge b{color:var(--brand2)}
+    .badge .ico{width:18px;text-align:center}
+
+    .priceRow{
+      display:flex; align-items:flex-end; justify-content:space-between;
+      gap:12px; flex-wrap:wrap;
+      padding: 10px 0 2px;
+    }
+    .prices{
+      display:flex; gap:12px; align-items:flex-end; flex-wrap:wrap;
+    }
+    .before{
+      color:#9aa3af;
+      text-decoration: line-through;
+      font-weight: 900;
+      font-size: 15px;
+    }
+    .after{
+      font-size: 28px;
+      font-weight: 1100;
+      color: var(--brand2);
+      letter-spacing:.2px;
+    }
+    .save{
+      background: var(--chip);
+      border: 1px solid rgba(63,160,232,.28);
+      color: var(--brand2);
+      padding: 8px 10px;
+      border-radius: 999px;
+      font-weight: 1000;
+      font-size: 13px;
+      box-shadow: 0 10px 22px rgba(63,160,232,.12);
+      white-space:nowrap;
+    }
+
+    /* 6 images placeholders */
+    .gallery{
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap:10px;
+      margin-top: 14px;
+    }
+    .gimg{
+      position:relative;
+      border-radius: 14px;
+      overflow:hidden;
+      background: linear-gradient(135deg, rgba(63,160,232,.14), rgba(255,255,255,.35));
+      border: 1px solid var(--line);
+      aspect-ratio: 1 / 1;
+      box-shadow: 0 10px 20px rgba(6,55,110,.06);
+    }
+    .gimg img{
+      width:100%; height:100%;
+      object-fit: cover;
+      display:block;
+    }
+    .gcap{
+      position:absolute;
+      inset:auto 10px 10px 10px;
+      background: rgba(255,255,255,.78);
+      border: 1px solid rgba(215,234,249,.95);
+      border-radius: 999px;
+      padding: 6px 10px;
+      font-size: 12.5px;
+      color:#334155;
+      backdrop-filter: blur(6px);
+    }
+    @media (max-width: 720px){
+      .gallery{grid-template-columns: repeat(2, 1fr)}
+    }
+
+    h2{
+      margin:0 0 6px;
+      font-size: 18px;
+      letter-spacing:.2px;
+    }
+    p{margin: 8px 0}
+    .muted{color:var(--muted)}
+    .highlight{
+      display:inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: rgba(63,160,232,.12);
+      border: 1px solid rgba(63,160,232,.20);
+      color: var(--brand2);
+      font-weight: 1000;
+      font-size: 12.5px;
+      margin-inline-start: 6px;
+    }
+
+    .bullets{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:8px 16px;
+      margin-top: 10px;
+      padding-inline-start: 18px;
+    }
+    .bullets li{margin:0}
+    @media (max-width: 720px){
+      .bullets{grid-template-columns: 1fr}
+    }
+
+    .items{ margin-top: 10px; }
+    .item{
+      padding: 10px 0;
+      border-bottom: 1px dashed rgba(215,234,249,.95);
+    }
+    .item:last-child{border-bottom:0}
+    .item b{color: var(--brand2)}
+    .mini{
+      font-size: 13.5px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    /* Reviews (all visible) */
+    .reviewsHead{
+      display:flex; align-items:center; justify-content:space-between;
+      gap:10px; flex-wrap:wrap;
+      margin-top: 4px;
+    }
+    .rating{
+      display:flex; align-items:center; gap:10px; flex-wrap:wrap;
+      color: var(--brand2);
+      font-weight: 1100;
+    }
+    .stars{letter-spacing: 1px; font-size: 16px}
+    .count{color:var(--muted); font-weight:900; font-size: 13.5px}
+    .reviews{
+      margin-top: 10px;
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:12px 18px;
+    }
+    .rev{
+      border-top: 1px solid var(--line);
+      padding-top: 10px;
+    }
+    .rev .who{
+      display:flex; align-items:center; justify-content:space-between;
+      gap:10px;
+      font-weight: 1000;
+      color:#0f172a;
+      font-size: 13.5px;
+    }
+    .rev .who span{color:var(--muted); font-weight:900; font-size:12.5px}
+    .rev .txt{margin: 6px 0 0; color:#111827; font-size: 13.8px}
+    @media (max-width: 720px){
+      .reviews{grid-template-columns: 1fr}
+    }
+
+    /* Why us */
+    .why{
+      margin-top: 10px;
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px 16px;
+      padding-inline-start: 18px;
+    }
+    .why li{margin:0}
+    @media (max-width: 720px){
+      .why{grid-template-columns: 1fr}
+    }
+
+    /* FAQ */
+    details{
+      border-top: 1px solid var(--line);
+      padding: 10px 0;
+    }
+    summary{
+      cursor:pointer;
+      font-weight: 1100;
+      color: var(--brand2);
+      list-style: none;
+    }
+    summary::-webkit-details-marker{display:none}
+    summary:after{
+      content:"＋";
+      float:left;
+      color: var(--brand2);
+      font-weight: 1100;
+    }
+    details[open] summary:after{content:"—"}
+    details p{margin: 8px 0 0; color:#111827}
+
+    .note{
+      font-size: 12.8px;
+      color: var(--muted);
+      margin-top: 10px;
+    }
+
+    .ctaStrip{
+      margin-top: 14px;
+      padding: 12px 0 0;
+      border-top: 1px solid var(--line);
+      display:flex; justify-content:space-between; align-items:center;
+      gap:10px; flex-wrap:wrap;
+    }
+    .ctaText b{color:var(--brand2)}
+    .ctaHint{color: var(--muted); font-size: 13px}
+  </style>
+</head>
+
+<body>
+  <main class="wrap">
+
+    <!-- HERO -->
+    <section class="section" aria-label="Blue Serum Hero">
+      <div class="topTag"><span class="dot"></span> 🇰🇷 SKIN1004 • Madagascar Centella Hyalu-Cica Blue Serum • 50ml 🇰🇷</div>
+
+      <h1>❤️ سيروم كوري للترطيب والإشراقة… بملمس خفيف مريح للبشرة</h1>
+      <p class="sub">
+        سيروم مرطب يهدّئ البشرة ويخليها أنعم وأهدى، مع دعم للإشراقة.
+        تركيبة <b>Hyalu-Cica</b> (هيالورونيك + سنتيلا) لترطيب متوازن وراحة فورية.
+      </p>
+
+      <div class="badges" role="list">
+        <div class="badge"><span class="ico">💧</span> 5 طبقات Hyaluronic <b>ترطيب طويل</b></div>
+        <div class="badge"><span class="ico">🌿</span> Centella Asiatica <b>تهدئة</b></div>
+        <div class="badge"><span class="ico">✨</span> Niacinamide <b>إشراقة</b></div>
+        <div class="badge"><span class="ico">🧱</span> Ceramide NP <b>دعم الحاجز</b></div>
+      </div>
+
+      <div class="priceRow">
+        <div class="prices">
+          <div class="before">السعر قبل: 1530 جنيه</div>
+          <div class="after">1199 جنيه</div>
+        </div>
+        <div class="save">خصم خاص 🔥 (لفترة محدودة)</div>
+      </div>
+
+      <div class="divider"></div>
+
+      <!-- 6 IMAGES -->
+      <div class="gallery" aria-label="Gallery 6 Images">
+        <div class="gimg">
+          <img src="https://i.postimg.cc/Qd1KnKWj/2.jpg" alt="Hyalu-Cica Blue Serum Image 1">
+     
+        </div>
+        <div class="gimg">
+          <img src="https://i.postimg.cc/wjLRbRsq/51Dp_SYTl7w_S_SL1000_1024x1024_2x.webp" alt="Hyalu-Cica Blue Serum Image 2">
+      
+        </div>
+        <div class="gimg">
+          <img src="https://i.postimg.cc/y8c3r3SV/61k_x_Nazy_L_AC_UF350_350_QL80.jpg" alt="Hyalu-Cica Blue Serum Image 3">
+      
+        </div>
+        <div class="gimg">
+          <img src="https://i.postimg.cc/t4WnmnVY/Blue_Serum_4YSK4YWl4Ya34YSC4YWm4YSL4YW14Yav4YSJ4YWh4Ya84YSR4YWm_ENG_4_(1).jpg" alt="Hyalu-Cica Blue Serum Image 4">
+       
+        </div>
+        <div class="gimg">
+          <img src="https://i.postimg.cc/6pn414GT/fa8f017c_ddee_44d7_8123_900fadfdd8d0.webp" alt="Hyalu-Cica Blue Serum Image 5">
+       
+        </div>
+        <div class="gimg">
+          <img src="https://i.postimg.cc/mgC161Fz/IMG_8855_9584d757_e2d1_4f67_a892_5e40ca42d8c8.webp" alt="Hyalu-Cica Blue Serum Image 6">
+      
+        </div>
+<div class="gimg">
+          <img src="https://i.postimg.cc/g28LBL6j/SKIN1004_Madagascar_Centella_Hyalu_Cica_Blue_Serum50ml.webp" alt="Hyalu-Cica Blue Serum Image 6">
+        
+        </div>
+<div class="gimg">
+          <img src="https://i.postimg.cc/bvPSXYQ5/08_02_2024_0637pmb2105d12714f7bf3c118.png" alt="Hyalu-Cica Blue Serum Image 6">
+     
+        </div>
+      </div>
+
+     
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- WHAT IT IS -->
+    <section class="section" aria-label="What it is">
+      <h2>هو إيه السيروم ده؟ <span class="highlight">Hydrating + Calming</span></h2>
+      <p class="muted">
+        سيروم خفيف “All-in-one” لترطيب وتهدئة البشرة، مع مكونات معروفة بدعم الحاجز والإشراقة زي
+        <b>Centella</b> و<b>5 Hyaluronic acids</b> و<b>Ceramide NP</b> و<b>Niacinamide</b> و<b>Adenosine</b>. 
+      </p>
+      <p class="note">معلومة التركيبة والمكونات الأساسية حسب وصف الشركة الرسمية. </p>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- BENEFITS -->
+    <section class="section" aria-label="Benefits">
+      <h2>فوائد السيروم</h2>
+      <ul class="bullets">
+        <li>ترطيب عميق وإحساس فوري بالراحة</li>
+        <li>تهدئة مظهر الاحمرار والانزعاج</li>
+        <li>يساعد على دعم حاجز البشرة (Barrier)</li>
+        <li>إشراقة/تفتيح لطيف مع الاستمرار (Niacinamide)</li>
+        <li>مناسب للبشرة الحساسة والعادية والجافة</li>
+        <li>ملمس خفيف سريع الامتصاص بدون لزوجة مزعجة</li>
+      </ul>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- KEY INGREDIENTS -->
+    <section class="section" aria-label="Key Ingredients">
+      <h2>المكونات الرئيسية (مختصر مفيد)</h2>
+
+      <div class="items">
+        <div class="item">
+          <b>🔹 Hyalu-Cica (Hyaluronic Acid + Centella Asiatica)</b>
+          <div class="mini">ترطيب + تهدئة في نفس الوقت… علشان بشرة أهدى وأنعم.</div>
+        </div>
+
+        <div class="item">
+          <b>🔹 5 أنواع Hyaluronic Acid</b>
+          <div class="mini">مستويات ترطيب متعددة تساعد في الحفاظ على الرطوبة فترة أطول.</div>
+        </div>
+
+        <div class="item">
+          <b>🔹 Hedera Helix (Ivy) Leaf/Stem Extract</b>
+          <div class="mini">يدعم مظهر البشرة الباهتة ويعطي إحساس “fresh”.</div>
+        </div>
+
+        <div class="item">
+          <b>🔹 Ceramide NP + Niacinamide + Adenosine</b>
+          <div class="mini">دعم للحاجز + إشراقة + عناية عامة بمظهر البشرة.</div>
+        </div>
+      </div>
+
+      <p class="note"><b>الحجم:</b> 50ml • <b>بلد المنشأ:</b> Korea 🇰🇷</p>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- HOW TO USE -->
+    <section class="section" aria-label="How to use">
+      <h2>طريقة الاستخدام</h2>
+      <ul class="bullets">
+        <li>استخدميه يوميًا صباحًا/مساءً</li>
+        <li>بعد الغسول والتونر: ضعي كمية مناسبة</li>
+        <li>وزعيه بلطف على الوجه والرقبة</li>
+        <li>بعده مرطب… وصباحًا لازم واقي شمس</li>
+        <li>لو بشرتك حساسة جدًا: ابدئي يوم بعد يوم</li>
+        <li>ثبتي الروتين 2–4 أسابيع لنتيجة أوضح</li>
+      </ul>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- REVIEWS (ALL VISIBLE: 26) -->
+    <section class="section" aria-label="Reviews">
+      <div class="reviewsHead">
+        <h2>تقييمات العملاء</h2>
+        <div class="rating" aria-label="Overall Rating">
+          <span class="stars">★★★★★</span>
+          <span>4.8/5</span>
+          <span class="count">• 26 تقييم</span>
+        </div>
+      </div>
+      
+
+      <div class="reviews">
+        <div class="rev"><div class="who">ندى <span>★★★★★</span></div><p class="txt">ترطيب من أول استخدام… وملمسه خفيف جدًا ومريح.</p></div>
+        <div class="rev"><div class="who">مريم <span>★★★★★</span></div><p class="txt">بشرتي الحساسة ارتاحت عليه… مفيش تهييج.</p></div>
+        <div class="rev"><div class="who">سارة <span>★★★★★</span></div><p class="txt">اداني “Glow” لطيف… ومع المرطب النتيجة تحفة.</p></div>
+        <div class="rev"><div class="who">هبة <span>★★★★☆</span></div><p class="txt">حلو قوي للترطيب… وبيمشي تحت المكياج كويس.</p></div>
+
+        <div class="rev"><div class="who">آية <span>★★★★★</span></div><p class="txt">الاحمرار قل عندي… وملمس البشرة بقى أنعم.</p></div>
+        <div class="rev"><div class="who">شيماء <span>★★★★★</span></div><p class="txt">مش لزج… وبيمتص بسرعة، ده أكتر حاجة حبيتها.</p></div>
+        <div class="rev"><div class="who">نور <span>★★★★★</span></div><p class="txt">ممتاز للجفاف الخفيف… حسيت بفرق واضح.</p></div>
+        <div class="rev"><div class="who">رنا <span>★★★★☆</span></div><p class="txt">مناسب جدًا لبشرتي المختلطة… ترطيب من غير دهون.</p></div>
+
+        <div class="rev"><div class="who">بسمة <span>★★★★★</span></div><p class="txt">الزجاجة شكلها شيك… والسيروم فعلاً لطيف.</p></div>
+        <div class="rev"><div class="who">فاطمة <span>★★★★★</span></div><p class="txt">بيخلي البشرة “مليانة” ومرتاحة… حبيته جدًا.</p></div>
+        <div class="rev"><div class="who">جنى <span>★★★★☆</span></div><p class="txt">نتيجته حلوة… ومع الاستمرار بتبان أكتر.</p></div>
+        <div class="rev"><div class="who">ياسمين <span>★★★★★</span></div><p class="txt">خفيف ومرطب… والريحة مش مزعجة خالص.</p></div>
+
+        <div class="rev"><div class="who">ريم <span>★★★★★</span></div><p class="txt">بشرتي كانت باهتة… بدأ يدي إشراقة تدريجيًا.</p></div>
+        <div class="rev"><div class="who">دينا <span>★★★★★</span></div><p class="txt">مناسب جدًا بعد التونر… وبيرطب من غير تقيل.</p></div>
+        <div class="rev"><div class="who">إسراء <span>★★★★☆</span></div><p class="txt">كويس جدًا… بس أنا بحب أحط طبقتين خفاف.</p></div>
+        <div class="rev"><div class="who">مي <span>★★★★★</span></div><p class="txt">التهدئة واضحة… خاصة بعد يوم طويل.</p></div>
+
+        <div class="rev"><div class="who">سلمى <span>★★★★★</span></div><p class="txt">مع المرطب اتحسن الجفاف حوالين الأنف.</p></div>
+        <div class="rev"><div class="who">لوجي <span>★★★★★</span></div><p class="txt">بيسيب لمسة ناعمة… ومش بيلمّع البشرة.</p></div>
+        <div class="rev"><div class="who">هاجر <span>★★★★☆</span></div><p class="txt">حلو للبشرة الحساسة… وبياخد وقت بسيط وتبان النتيجة.</p></div>
+        <div class="rev"><div class="who">نهى <span>★★★★★</span></div><p class="txt">ده أحسن سيروم ترطيب جربته في الفئة دي.</p></div>
+
+        <div class="rev"><div class="who">روان <span>★★★★★</span></div><p class="txt">الملمس تحفة… ينفع صباحًا ومساءً بدون مشاكل.</p></div>
+        <div class="rev"><div class="who">سوسن <span>★★★★★</span></div><p class="txt">خفيف ويهدي البشرة… خصوصًا مع الاحمرار.</p></div>
+        <div class="rev"><div class="who">داليا <span>★★★★☆</span></div><p class="txt">مرطب وهادئ… بس لازم واقي شمس صباحًا أكيد.</p></div>
+        <div class="rev"><div class="who">إيمان <span>★★★★★</span></div><p class="txt">بشرتي بقت أنعم… وحسيت بنضارة أكتر.</p></div>
+
+        <div class="rev"><div class="who">منّة <span>★★★★★</span></div><p class="txt">ممتاز تحت المكياج… مبيكوّمش ولا بيلزق.</p></div>
+        <div class="rev"><div class="who">هنا <span>★★★★★</span></div><p class="txt">سيروم “آمن” يوميًا… وده اللي كنت بدور عليه.</p></div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- WHY BUY FROM US -->
+    <section class="section" aria-label="Why Buy">
+      <h2>ليه تشتري من متجرنا؟</h2>
+      <ul class="why">
+        <li>✅ منتجات أصلية 100%</li>
+        <li>✅ مصدر موثوق</li>
+        <li>✅ شحن سريع داخل مصر</li>
+        <li>✅ دعم قبل وبعد الطلب</li>
+        <li>✅ تغليف آمن ومحترف</li>
+        <li>✅ ثقة آلاف العملاء</li>
+      </ul>
+
+      <div class="ctaStrip">
+        <div class="ctaText">
+          <b>السعر الآن:</b> 1199 جنيه <span class="muted">بدل</span> <span class="before" style="font-size:14px">1530</span>
+        </div>
+       
+
+      <!-- PLACE ORDER FORM HERE -->
+      <div style="margin-top:10px"></div>
+      <!-- الصق هنا كود الفورم أو زر "اطلبي الآن" من EasyOrders -->
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- FAQ -->
+    <section class="section" aria-label="FAQ">
+      <h2>الأسئلة الشائعة</h2>
+
+      <details>
+        <summary>السيروم مناسب لأي نوع بشرة؟</summary>
+        <p>مناسب خصوصًا للبشرة الحساسة والعادية والجافة، وممكن يناسب المختلطة حسب روتينك. :contentReference[oaicite:1]{index=1}</p>
+      </details>
+
+      <details>
+        <summary>هل فيه مكونات للإشراقة/التفتيح؟</summary>
+        <p>من المكونات المعروفة بدعم الإشراقة: Niacinamide، ومذكور ضمن مكونات/وصف المنتج. :contentReference[oaicite:2]{index=2}</p>
+      </details>
+
+      <details>
+        <summary>أستخدمه إمتى في الروتين؟</summary>
+        <p>بعد الغسول والتونر، ثم المرطب. صباحًا لازم واقي شمس.</p>
+      </details>
+
+      <details>
+        <summary>هل ينفع مع البشرة الحساسة؟</summary>
+        <p>هو موجه أساسًا للترطيب والتهدئة، ومذكور إنه مناسب للبشرة الحساسة. :contentReference[oaicite:3]{index=3}</p>
+      </details>
+
+      <details>
+        <summary>المكونات الأساسية إيه؟</summary>
+        <p>Key ingredients تشمل Centella Asiatica Leaf Water وHyaluronic Acid وCeramide NP وHedera Helix (Ivy). :contentReference[oaicite:4]{index=4}</p>
+      </details>
+
+    
+    </section>
+
+  </main>
+</body>
+</html>
